@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<manifest>
+  <remote name="github_new" fetch="https://github.com/" />
+  <remote name="gitlab_mtg" fetch="https://gitlab.com/" />
+
+  <!-- Orange Pi -->
+    <!-- Orange Pi 3B v1.1 -->
+    <project path="device/opi/opi3b" name="yoni13/android_device_opi_opi3b" remote="github_new" revision="android-16.0" >
+      <linkfile src="mkimg.sh" dest="opi3b-mkimg.sh" /> 
+    </project>
+
+  <!-- Orange Pi 3b Kernel-->
+  <project path="device/opi/opi3b-kernel" name="yoni13/android_device_opi_opi3b-kernel" remote="github_new" revision="android-16.0" />
+  <project path="vendor/opi" name="yoni13/proprietary_vendor_opi" remote="github_new" revision="android-16.0_r3" />
+
+  <!-- Audio -->
+  <project path="external/alsa-lib" name="dvab-sarma/android_external_alsa-lib" remote="github_new" revision="android-16.0_r3" />
+  <project path="external/alsa-utils" name="dvab-sarma/android_external_alsa-utils" remote="github_new" revision="android-16.0_r3" />
+
+  <!-- Build -->
+
+  <remove-project name="platform/external/libcamera" />
+
+  <!-- FFmpeg -->
+  <remove-project name="platform/external/libudev-zero" />
+  <project path="external/ffmpeg" name="dvab-sarma/android_external_ffmpeg" remote="github_new" revision="android-16.0_r3" />
+  <project path="external/ffmpeg_codec2" name="dvab-sarma/android_external_ffmpeg_codec2" remote="github_new" revision="android-16.0_r3" />
+  <project path="external/libudev-zero" name="dvab-sarma/android_external_libudev-zero" remote="github_new" revision="android-16.0_r3" />
+
+  <!-- Graphics -->
+  <remove-project name="platform/external/drm_hwcomposer" />
+  <remove-project name="platform/external/minigbm" />
+  <project path="external/drm_hwcomposer" name="yoni13/android_external_drm_hwcomposer" remote="github_new" revision="android-16.0_r3" />
+  <project path="external/mesa3d-panfrost" name="dvab-sarma/android_external_mesa3d_panfrost" remote="github_new" revision="android-16.0_r3" />
+  <project path="external/minigbm" name="dvab-sarma/android_external_minigbm" remote="github_new" revision="android-16.0_r3" />
+  <!-- <project path="external/minigbm" 
+         name="TinkerBoard-Android/rockchip-android-external-minigbm" 
+         remote="github_new" 
+         revision="android14-rockchip" /> -->
+
+  <!-- v4l2_codec2 -->
+  <remove-project name="platform/external/v4l2_codec2" />
+  <project path="external/mpp" name="rockchip-linux/mpp" remote="github_new" revision="develop" />
+  <project path="hardware/rockchip/codec2" name="TinkerBoard-Android/rockchip-android-vendor-rockchip-hardware-codec2" remote="github_new" revision="android14-rockchip" />
+  <project path="hardware/rockchip/librga" name="TinkerBoard-Android/rockchip-android-linux-rga" remote="github_new" revision="android14-rockchip" />
+  <project path="hardware/rockchip/libhardware" 
+         name="TinkerBoard-Android/rockchip-android-hardware-rk35-libhardware_rockchip" 
+         remote="github_new" 
+         revision="android14-rockchip" />
+  <!-- hardware encoding didnt work lol -->
+  <!-- software is enought to decode 720p 30fps -->
+  
+  
+  <!-- <project path="external/v4l2_codec2" name="raspberry-vanilla/android_external_v4l2_codec2" remote="github_new" revision="android-16.0" />  -->
+  
+  <!-- Bluetooth -->
+  <project path="hardware/opi/hcitools" name="yoni13/android_hardware_opi_hcitools" remote="github_new" revision="android-16.0" />
+  <project path="hardware/sprd" name="yoni13/android_hardware_sprd" remote="github_new" revision="omni-12.1" />
+ 
+  <!-- MindTheGapps -->
+  <project path="vendor/gapps_tv" name="MindTheGapps/vendor_gapps_tv" remote="gitlab_mtg" revision="baklava" />
+
+</manifest>
